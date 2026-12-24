@@ -37,4 +37,4 @@
 
 ## 项目自身许可证
 
-项目源代码使用根目录 [MIT LICENSE](LICENSE)。运行时依赖树（109 个组件，含前端打包依赖）见 [CycloneDX SBOM](docs/dependency-sbom.cdx.json)，许可证包含 MIT、ISC、BSD-3-Clause、0BSD 及这些许可证的组合。各包版权与许可全文见 [第三方声明](docs/THIRD_PARTY_NOTICES.txt)。SBOM 不是漏洞扫描结果；开发依赖不在该运行时清单内。
+项目源代码使用根目录 [MIT LICENSE](LICENSE)。运行时依赖树（109 个组件，含前端打包依赖）见 [CycloneDX SBOM](docs/dependency-sbom.cdx.jsonon)，许可证包含 MIT、ISC、BSD-3-Clause、0BSD 及这些许可证的组合。各包版权与许可全文见 [第三方声明](docs/THIRD_PARTY_NOTICES.txt)。SBOM 不是漏洞扫描结果；开发依赖不在该运行时清单内。

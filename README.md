@@ -505,4 +505,4 @@ E2E 覆盖的真实路径（非 mock 掉的前端）：
 - [API 参考](docs/API.md) — 48 个 HTTP 端点
 - [更新日志](CHANGELOG.md) · [贡献指南](CONTRIBUTING.md)
 
-**许可证：** 项目代码采用 [MIT](LICENSE)。内置原创题目沿用题库来源记录中的 `CC0-1.0`；外部导入数据按各自许可使用。第三方依赖见 [许可证清单](THIRD_PARTY_LICENSES.md) 与 [运行时 SBOM](docs/dependency-sbom.cdx.json)。**项目代码许可不替代外部数据集许可。** 安全问题请参阅 [SECURITY.md](SECURITY.md)。
+**许可证：** 项目代码采用 [MIT](LICENSE)。内置原创题目沿用题库来源记录中的 `CC0-1.0`；外部导入数据按各自许可使用。第三方依赖见 [许可证清单](THIRD_PARTY_LICENSES.md) 与 [运行时 SBOM](docs/dependency-sbom.cdx.jsonon)。**项目代码许可不替代外部数据集许可。** 安全问题请参阅 [SECURITY.md](SECURITY.md)。
